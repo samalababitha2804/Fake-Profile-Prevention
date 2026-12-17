@@ -2,7 +2,9 @@
 
 ## Live Demo
 
-[**Click Here to View the Live Application**](PASTE-YOUR-LIVE-DEMO-LINK)
+## Live Demo
+
+[**Click Here to View Fake Profile Prevention**](https://fake-profile-prevention-fqpyvuvnaaqbd5w9zkuoyk.streamlit.app/)
 
 ## Overview
 
