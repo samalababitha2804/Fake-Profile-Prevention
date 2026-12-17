@@ -2,8 +2,6 @@
 
 ## Live Demo
 
-## Live Demo
-
 [**Click Here to View Fake Profile Prevention**](https://fake-profile-prevention-fqpyvuvnaaqbd5w9zkuoyk.streamlit.app/)
 
 ## Overview
